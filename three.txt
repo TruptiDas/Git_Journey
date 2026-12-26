@@ -1,2 +1,3 @@
 Three file
-There are changes in 3
+This is file of 3
+
