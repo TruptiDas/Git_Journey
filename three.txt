@@ -1,1 +1,2 @@
 Three file
+This is file of 3
